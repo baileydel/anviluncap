@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "package": "wcl102.anviluncap.mixin",
+    "refmap": "mixins.anviluncap.refmap.json",
+    "minVersion": "0.7.3",
+    "compatibilityLevel": "JAVA_8",
+    "mixins": [
+        "ContainerRepairMixin"
+    ],
+    "client": [
+        "GuiRepairMixin"
+    ]
+}
